@@ -1,0 +1,17 @@
+CUSTOMER CHURN ANALYTICS
+Business Insights & Recommendations
+==================================
+
+Analysis scope: 1,000 customers sampled from the original dataset.
+
+- Overall churn: 422 customers churned (42.20%), while 578 remained active (57.80%). The business should prioritize retention campaigns to reduce customer loss.
+
+- Subscription type: Monthly customers have the highest churn rate (52.40%), compared with quarterly (34.59%) and yearly customers (28.37%). Promote longer-term subscriptions through relevant benefits and upgrade offers.
+
+- Age group: Customers under 25 have the highest churn rate (46.11%) among the age groups. Offer targeted onboarding and personalized engagement for this segment.
+
+- Customer engagement: Churned customers averaged 46.06 sessions compared with 63.21 for active customers. Monitor declining activity and send timely re-engagement reminders.
+
+- Customer feedback: Churned customers averaged a feedback score of 5.31, compared with 6.17 among active customers. Investigate low feedback scores, resolve recurring complaints, and improve customer support.
+
+These findings describe associations within the sample and do not establish causation.
