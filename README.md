@@ -40,7 +40,8 @@ The sample preserves the overall churn proportion approximately. All reported re
 
 ## Dashboard Preview
 
-![Customer Churn Analytics Dashboard](Dashboard.png)
+<img width="1440" height="810" alt="Dashboard" src="https://github.com/user-attachments/assets/ee2615e3-8382-4a15-a31b-41bc0cf220d8" />
+
 
 The dashboard includes four KPI cards, four analytical visuals and three interactive slicers for Subscription Type, Gender and Age Group.
 
